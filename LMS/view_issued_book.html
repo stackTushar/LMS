@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LMS - View Issued Books</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-4.4.1/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f5f5f5;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 1000px;
+            margin-top: 30px;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .table-container {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+        table {
+            margin-bottom: 0;
+        }
+        table thead {
+            background: #f8f9fa;
+        }
+        table th {
+            border-bottom: 2px solid #dee2e6;
+            font-weight: 600;
+            color: #333;
+        }
+        table td {
+            padding: 12px;
+            vertical-align: middle;
+        }
+        .badge-due {
+            background: #ffc107;
+            color: #333;
+        }
+        .badge-returned {
+            background: #28a745;
+            color: white;
+        }
+        .badge-overdue {
+            background: #dc3545;
+            color: white;
+        }
+        .btn-back {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        .btn-back:hover {
+            background: #5568d3;
+            color: white;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📖 View Issued Books</h1>
+        </div>
+
+        <div class="table-container">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Author</th>
+                        <th>Issue Date</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>The Great Gatsby</td>
+                        <td>F. Scott Fitzgerald</td>
+                        <td>2024-01-15</td>
+                        <td>2024-02-15</td>
+                        <td><span class="badge badge-returned">Returned</span></td>
+                    </tr>
+                    <tr>
+                        <td>To Kill a Mockingbird</td>
+                        <td>Harper Lee</td>
+                        <td>2024-01-20</td>
+                        <td>2024-02-20</td>
+                        <td><span class="badge badge-returned">Returned</span></td>
+                    </tr>
+                    <tr>
+                        <td>1984</td>
+                        <td>George Orwell</td>
+                        <td>2024-02-01</td>
+                        <td>2024-03-01</td>
+                        <td><span class="badge badge-due">Due</span></td>
+                    </tr>
+                    <tr>
+                        <td>Pride and Prejudice</td>
+                        <td>Jane Austen</td>
+                        <td>2024-01-10</td>
+                        <td>2024-02-10</td>
+                        <td><span class="badge badge-overdue">Overdue</span></td>
+                    </tr>
+                    <tr>
+                        <td>The Catcher in the Rye</td>
+                        <td>J.D. Salinger</td>
+                        <td>2024-02-05</td>
+                        <td>2024-03-05</td>
+                        <td><span class="badge badge-due">Due</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <a href="user_dashboard.html" class="btn-back">Back to Dashboard</a>
+    </div>
+</body>
+</html>
+

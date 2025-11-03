@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LMS - Book Details</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-4.4.1/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f5f5f5;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 900px;
+            margin-top: 30px;
+        }
+        .btn-back {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        .btn-back:hover {
+            background: #5568d3;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .book-container {
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .book-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+        }
+        .book-header h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .book-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 30px;
+        }
+        .book-cover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 400px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            color: white;
+        }
+        .book-info {
+            display: flex;
+            flex-direction: column;
+        }
+        .info-row {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        .info-label {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        .info-value {
+            color: #333;
+            font-size: 16px;
+        }
+        .rating {
+            color: #ffc107;
+            font-size: 18px;
+        }
+        .availability {
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .availability.available {
+            background: #d4edda;
+            color: #155724;
+        }
+        .availability.unavailable {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .btn-issue {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .btn-issue:hover {
+            background: #218838;
+        }
+        .btn-issue:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        .btn-wishlist {
+            background: #ffc107;
+            color: #333;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 16px;
+        }
+        .btn-wishlist:hover {
+            background: #e0a800;
+        }
+        .description {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .description h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .description p {
+            color: #666;
+            line-height: 1.6;
+        }
+        @media (max-width: 768px) {
+            .book-content {
+                grid-template-columns: 1fr;
+            }
+            .book-cover {
+                height: 300px;
+                font-size: 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="browse_books.html" class="btn-back">← Back to Books</a>
+        
+        <div class="book-container">
+            <div class="book-header">
+                <h1 id="bookTitle">The Great Gatsby</h1>
+            </div>
+
+            <div class="book-content">
+                <div class="book-cover">📖</div>
+
+                <div class="book-info">
+                    <div class="info-row">
+                        <div class="info-label">Author</div>
+                        <div class="info-value" id="bookAuthor">F. Scott Fitzgerald</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">Category</div>
+                        <div class="info-value" id="bookCategory">Fiction</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">ISBN</div>
+                        <div class="info-value" id="bookISBN">978-0-7432-7356-5</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">Published</div>
+                        <div class="info-value" id="bookPublished">April 10, 1925</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">Pages</div>
+                        <div class="info-value" id="bookPages">180</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">Rating</div>
+                        <div class="rating">★★★★★ (4.5/5)</div>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="info-label">Available Copies</div>
+                        <div class="info-value" id="bookCopies">3</div>
+                    </div>
+
+                    <div class="availability available" id="bookAvailability">
+                        ✓ Available
+                    </div>
+
+                    <button class="btn-issue" id="issueBtn" onclick="issueBook()">Issue This Book</button>
+                    <button class="btn-wishlist" onclick="addToWishlist()">❤️ Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="description">
+                <h3>📖 Description</h3>
+                <p id="bookDescription">
+                    The Great Gatsby is a novel of the Jazz Age that has been acclaimed by generations of readers. 
+                    The story of the mysteriously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan 
+                    is a classic American tale. Set in the summer of 1922, the novel takes place following the end 
+                    of World War I. The narrator, Nick Carraway, moves to West Egg to learn about the bond business. 
+                    He rents a small house next to the mysterious millionaire Jay Gatsby. Nick is invited to Gatsby's 
+                    lavish party, where he meets the beautiful Daisy Buchanan, his cousin, and her husband Tom Buchanan.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sample book data
+        const bookData = {
+            title: "The Great Gatsby",
+            author: "F. Scott Fitzgerald",
+            category: "Fiction",
+            isbn: "978-0-7432-7356-5",
+            published: "April 10, 1925",
+            pages: "180",
+            copies: "3",
+            available: true,
+            description: "The Great Gatsby is a novel of the Jazz Age that has been acclaimed by generations of readers. The story of the mysteriously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan is a classic American tale. Set in the summer of 1922, the novel takes place following the end of World War I. The narrator, Nick Carraway, moves to West Egg to learn about the bond business. He rents a small house next to the mysterious millionaire Jay Gatsby. Nick is invited to Gatsby's lavish party, where he meets the beautiful Daisy Buchanan, his cousin, and her husband Tom Buchanan."
+        };
+
+        // Populate book details
+        document.getElementById('bookTitle').textContent = bookData.title;
+        document.getElementById('bookAuthor').textContent = bookData.author;
+        document.getElementById('bookCategory').textContent = bookData.category;
+        document.getElementById('bookISBN').textContent = bookData.isbn;
+        document.getElementById('bookPublished').textContent = bookData.published;
+        document.getElementById('bookPages').textContent = bookData.pages;
+        document.getElementById('bookCopies').textContent = bookData.copies;
+        document.getElementById('bookDescription').textContent = bookData.description;
+
+        // Update availability
+        const availabilityDiv = document.getElementById('bookAvailability');
+        const issueBtn = document.getElementById('issueBtn');
+        if (!bookData.available) {
+            availabilityDiv.className = 'availability unavailable';
+            availabilityDiv.textContent = '✗ Not Available';
+            issueBtn.disabled = true;
+            issueBtn.textContent = 'Out of Stock';
+        }
+
+        function issueBook() {
+            alert(`✅ Book "${bookData.title}" has been issued to you!\n\nDue Date: 30 days from today`);
+        }
+
+        function addToWishlist() {
+            alert(`❤️ "${bookData.title}" has been added to your wishlist!`);
+        }
+    </script>
+</body>
+</html>
+

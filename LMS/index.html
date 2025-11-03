@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>LMS - User Login</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="bootstrap-4.4.1/css/bootstrap.min.css" />
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .container-center {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        max-width: 500px;
+        width: 100%;
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .header h1 {
+        color: #333;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+      .header p {
+        color: #666;
+        font-size: 14px;
+      }
+      .form-group label {
+        font-weight: 500;
+        color: #333;
+      }
+      .form-control {
+        border-radius: 5px;
+        border: 1px solid #ddd;
+        padding: 10px 15px;
+      }
+      .form-control:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+      }
+      .btn-login {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: 500;
+        width: 100%;
+        margin-top: 20px;
+      }
+      .btn-login:hover {
+        background: linear-gradient(135deg, #5568d3 0%, #653a8a 100%);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+      }
+      .links {
+        text-align: center;
+        margin-top: 20px;
+      }
+      .links a {
+        color: #667eea;
+        text-decoration: none;
+        margin: 0 10px;
+        font-size: 14px;
+      }
+      .links a:hover {
+        text-decoration: underline;
+      }
+      .info-box {
+        background: #f0f4ff;
+        border-left: 4px solid #667eea;
+        padding: 15px;
+        margin-top: 20px;
+        border-radius: 5px;
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-center">
+      <div class="header">
+        <h1>📚 LMS</h1>
+        <p>Library Management System - User Login</p>
+      </div>
+
+      <form method="POST" action="/login">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn btn-login">Login</button>
+      </form>
+
+      <div class="links">
+        <a href="signup.html">📝 Sign Up</a>
+        <a href="admin/login.html">🔐 Admin Login</a>
+      </div>
+
+      <div class="info-box">
+        <strong>Demo Credentials:</strong><br />
+        Email: admin@gmail.com<br />
+        Password: admin@1234
+      </div>
+    </div>
+  </body>
+</html>

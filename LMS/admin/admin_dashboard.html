@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>LMS - Admin Dashboard</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap-4.4.1/css/bootstrap.min.css" />
+    <style>
+      body {
+        background: #f5f5f5;
+        padding: 20px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .container {
+        max-width: 1000px;
+        margin-top: 30px;
+      }
+      .header {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        padding: 30px;
+        border-radius: 5px;
+        margin-bottom: 30px;
+      }
+      .header h1 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: bold;
+      }
+      .header p {
+        margin: 10px 0 0 0;
+        font-size: 16px;
+        opacity: 0.9;
+      }
+      .stats-row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+      }
+      .stat-card {
+        background: white;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+      .stat-card h5 {
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      .stat-card h2 {
+        color: #f093fb;
+        font-size: 36px;
+        font-weight: bold;
+        margin: 0;
+      }
+      .quick-links {
+        background: white;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .quick-links h5 {
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+      .btn-group-custom {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .btn-group-custom a {
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+      .btn-dashboard {
+        background: #f093fb;
+      }
+      .btn-dashboard:hover {
+        background: #e07ae0;
+        color: white;
+        transform: translateY(-2px);
+      }
+      .btn-books {
+        background: #28a745;
+      }
+      .btn-books:hover {
+        background: #218838;
+        color: white;
+        transform: translateY(-2px);
+      }
+      .btn-authors {
+        background: #17a2b8;
+      }
+      .btn-authors:hover {
+        background: #138496;
+        color: white;
+        transform: translateY(-2px);
+      }
+      .btn-categories {
+        background: #ffc107;
+        color: #333;
+      }
+      .btn-categories:hover {
+        background: #e0a800;
+        color: #333;
+        transform: translateY(-2px);
+      }
+      .btn-users {
+        background: #6f42c1;
+      }
+      .btn-users:hover {
+        background: #5a32a3;
+        color: white;
+        transform: translateY(-2px);
+      }
+      .btn-logout {
+        background: #dc3545;
+      }
+      .btn-logout:hover {
+        background: #c82333;
+        color: white;
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🔐 Admin Dashboard</h1>
+        <p>Welcome, admin@gmail.com</p>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <h5>📚 Total Books</h5>
+          <h2>150</h2>
+        </div>
+        <div class="stat-card">
+          <h5>👥 Total Users</h5>
+          <h2>45</h2>
+        </div>
+        <div class="stat-card">
+          <h5>📖 Books Issued</h5>
+          <h2>32</h2>
+        </div>
+        <div class="stat-card">
+          <h5>⚠️ Overdue</h5>
+          <h2>5</h2>
+        </div>
+      </div>
+
+      <div class="quick-links">
+        <h5>Quick Links</h5>
+        <div class="btn-group-custom">
+          <a href="admin_dashboard_enhanced.html" class="btn-dashboard"
+            >Enhanced Dashboard</a
+          >
+          <a href="admin_dashboard.html" class="btn-dashboard">Dashboard</a>
+          <a href="manage_book.html" class="btn-books">Manage Books</a>
+          <a href="manage_author.html" class="btn-authors">Manage Authors</a>
+          <a href="manage_category.html" class="btn-categories"
+            >Manage Categories</a
+          >
+          <a href="manage_user.html" class="btn-users">Manage Users</a>
+          <a href="../index.html" class="btn-logout">Logout</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

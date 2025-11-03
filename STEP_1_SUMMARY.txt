@@ -1,0 +1,71 @@
+================================================================================
+                    STEP 1: INSTALL PHP - QUICK SUMMARY
+================================================================================
+
+WHAT TO DO:
+-----------
+1. Download PHP from https://www.php.net/downloads
+2. Extract to C:\php
+3. Verify installation with: php -v
+
+DETAILED STEPS:
+---------------
+
+1. DOWNLOAD PHP
+   - Open browser: https://www.php.net/downloads
+   - Look for "Windows builds" section
+   - Download "VS16 x64 Non Thread Safe" (latest version)
+   - Wait for download to complete (50-60 MB)
+
+2. EXTRACT PHP
+   - Open File Explorer
+   - Go to Downloads folder
+   - Right-click PHP ZIP file
+   - Select "Extract All..."
+   - Choose destination: C:\php
+   - Click Extract
+   - Wait 1-2 minutes
+
+3. VERIFY INSTALLATION
+   - Open PowerShell (search in Start menu)
+   - Type: php -v
+   - Press Enter
+   - Should see: PHP 8.2.x (or similar version)
+
+EXPECTED OUTPUT:
+----------------
+PHP 8.2.12 (cli) (built: Oct 17 2023 15:47:14) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.2.12, Copyright (c) Zend Technologies
+
+TROUBLESHOOTING:
+----------------
+If "php: The term 'php' is not recognized":
+  Option 1: Add C:\php to system PATH
+  Option 2: Use full path: C:\php\php.exe -v
+
+If download fails:
+  - Check internet connection
+  - Try different browser
+  - Try: https://windows.php.net/downloads/releases/
+
+If extraction fails:
+  - Create C:\php folder manually first
+  - Try 7-Zip or WinRAR instead of Windows built-in
+  - Download PHP again
+
+CHECKLIST:
+----------
+[ ] Downloaded PHP ZIP file
+[ ] Extracted to C:\php
+[ ] C:\php\php.exe exists
+[ ] php -v shows version
+[ ] PHP version is 7.2 or higher
+
+NEXT STEP:
+----------
+Once PHP is installed, proceed to:
+STEP 2: Set Up Database
+
+================================================================================
+

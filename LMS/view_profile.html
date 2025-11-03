@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LMS - View Profile</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-4.4.1/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f5f5f5;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 800px;
+            margin-top: 30px;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .card {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: none;
+            margin-bottom: 20px;
+        }
+        .profile-info {
+            background: white;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .profile-row {
+            display: flex;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .profile-row:last-child {
+            border-bottom: none;
+        }
+        .profile-label {
+            font-weight: bold;
+            color: #333;
+            width: 150px;
+        }
+        .profile-value {
+            color: #666;
+            flex: 1;
+        }
+        .btn-group-custom {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .btn-group-custom a {
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .btn-edit {
+            background: #ffc107;
+            color: #333;
+        }
+        .btn-edit:hover {
+            background: #e0a800;
+            color: #333;
+            transform: translateY(-2px);
+        }
+        .btn-back {
+            background: #667eea;
+        }
+        .btn-back:hover {
+            background: #5568d3;
+            color: white;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>👤 View Profile</h1>
+        </div>
+
+        <div class="profile-info">
+            <div class="profile-row">
+                <div class="profile-label">Name:</div>
+                <div class="profile-value">Admin User</div>
+            </div>
+            <div class="profile-row">
+                <div class="profile-label">Email:</div>
+                <div class="profile-value">admin@gmail.com</div>
+            </div>
+            <div class="profile-row">
+                <div class="profile-label">Phone:</div>
+                <div class="profile-value">+91 9876543210</div>
+            </div>
+            <div class="profile-row">
+                <div class="profile-label">Address:</div>
+                <div class="profile-value">123 Main Street, City, State 12345</div>
+            </div>
+            <div class="profile-row">
+                <div class="profile-label">Member Since:</div>
+                <div class="profile-value">January 1, 2024</div>
+            </div>
+            <div class="profile-row">
+                <div class="profile-label">Status:</div>
+                <div class="profile-value"><span class="badge badge-success">Active</span></div>
+            </div>
+
+            <div class="btn-group-custom">
+                <a href="edit_profile.html" class="btn-edit">Edit Profile</a>
+                <a href="user_dashboard.html" class="btn-back">Back to Dashboard</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
